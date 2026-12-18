@@ -1,0 +1,40 @@
+{
+  "id": "yoga_warrior_ii_side",
+  "name": "Yoga Warrior II Side",
+  "standing": true,
+  "tags": [
+    "fitness",
+    "yoga",
+    "warrior ii",
+    "side profile",
+    "standing",
+    "indoor",
+    "joints",
+    "tips"
+  ],
+  "tips": [
+    "Front knee bent at 90 degrees, back leg straight",
+    "Arms extended parallel to floor, palms down",
+    "Gaze over front fingertips, hips squared"
+  ],
+  "camera_cues": [
+    "Full body side profile",
+    "Eye-level height",
+    "Capture full extension of arms and legs"
+  ],
+  "joints": {
+    "nose": [0.60, 0.16, 0.0],
+    "l_shoulder": [0.54, 0.26, 0.0],
+    "r_shoulder": [0.66, 0.26, 0.0],
+    "l_elbow": [0.50, 0.38, 0.0],
+    "r_elbow": [0.70, 0.38, 0.0],
+    "l_wrist": [0.46, 0.40, 0.0],
+    "r_wrist": [0.74, 0.40, 0.0],
+    "l_hip": [0.56, 0.52, 0.0],
+    "r_hip": [0.64, 0.52, 0.0],
+    "l_knee": [0.56, 0.74, 0.0],
+    "r_knee": [0.64, 0.52, 0.0],
+    "l_ankle": [0.55, 0.92, 0.0],
+    "r_ankle": [0.66, 0.60, 0.0]
+  }
+}
