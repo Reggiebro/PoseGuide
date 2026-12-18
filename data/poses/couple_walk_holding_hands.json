@@ -1,0 +1,40 @@
+{
+  "id": "couple_walk_holding_hands",
+  "name": "Couple Walk Holding Hands",
+  "standing": true,
+  "tags": [
+    "outdoor",
+    "duo",
+    "holding hands",
+    "walking",
+    "couple",
+    "daylight",
+    "joints",
+    "tips"
+  ],
+  "tips": [
+    "Interlaced fingers, arms relaxed at side",
+    "Walk side by side, shoulders aligned",
+    "Gaze forward or toward each other"
+  ],
+  "camera_cues": [
+    "Medium full body, both figures",
+    "Eye-level height",
+    "Capture stride symmetry"
+  ],
+  "joints": {
+    "nose": [0.50, 0.18, 0.0],
+    "l_shoulder": [0.46, 0.28, 0.0],
+    "r_shoulder": [0.54, 0.28, 0.0],
+    "l_elbow": [0.44, 0.40, 0.0],
+    "r_elbow": [0.56, 0.40, 0.0],
+    "l_wrist": [0.48, 0.50, 0.0],
+    "r_wrist": [0.52, 0.50, 0.0],
+    "l_hip": [0.48, 0.56, 0.0],
+    "r_hip": [0.52, 0.56, 0.0],
+    "l_knee": [0.48, 0.74, 0.0],
+    "r_knee": [0.52, 0.74, 0.0],
+    "l_ankle": [0.47, 0.92, 0.0],
+    "r_ankle": [0.53, 0.92, 0.0]
+  }
+}

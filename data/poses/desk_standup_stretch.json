@@ -1,0 +1,40 @@
+{
+  "id": "desk_standup_stretch",
+  "name": "Desk Standup Stretch",
+  "standing": true,
+  "tags": [
+    "indoor",
+    "office",
+    "ergonomics",
+    "standup stretch",
+    "desk",
+    "portrait",
+    "joints",
+    "tips"
+  ],
+  "tips": [
+    "Stand tall, arms raised overhead",
+    "Interlace fingers, palms facing up",
+    "Gaze forward, breathe deeply"
+  ],
+  "camera_cues": [
+    "Medium shot, full upper body",
+    "Eye-level height",
+    "Capture full arm extension upward"
+  ],
+  "joints": {
+    "nose": [0.50, 0.14, 0.0],
+    "l_shoulder": [0.46, 0.24, 0.0],
+    "r_shoulder": [0.54, 0.24, 0.0],
+    "l_elbow": [0.44, 0.14, 0.0],
+    "r_elbow": [0.56, 0.14, 0.0],
+    "l_wrist": [0.48, 0.06, 0.0],
+    "r_wrist": [0.52, 0.06, 0.0],
+    "l_hip": [0.48, 0.54, 0.0],
+    "r_hip": [0.52, 0.54, 0.0],
+    "l_knee": [0.48, 0.72, 0.0],
+    "r_knee": [0.52, 0.72, 0.0],
+    "l_ankle": [0.48, 0.90, 0.0],
+    "r_ankle": [0.52, 0.90, 0.0]
+  }
+}
